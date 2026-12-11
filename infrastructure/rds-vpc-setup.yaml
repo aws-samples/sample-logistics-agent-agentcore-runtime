@@ -341,7 +341,7 @@ Resources:
       DBInstanceIdentifier: agentcore-postgres-db
       DBName: company_logistics_db
       Engine: postgres
-      EngineVersion: '15.10'
+      EngineVersion: '15.20'
       DBInstanceClass: !Ref DBInstanceClass
       AllocatedStorage: !Ref DBAllocatedStorage
       StorageType: gp3
@@ -464,11 +464,3 @@ Outputs:
   DBName:
     Description: Database name
     Value: company_logistics_db
-
-  RDSEndpoint:
-    Description: PostgreSQL host endpoint
-    Value: !GetAtt RDSInstance.Endpoint.Address
-    
-  RDSPort:
-    Description: PostgreSQL port
-    Value: !GetAtt RDSInstance.Endpoint.Port
