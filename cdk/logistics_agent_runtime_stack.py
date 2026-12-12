@@ -80,7 +80,7 @@ class LogisticsAgentRuntimeStack(Stack):
             path=agent_dir_path,
             bundling=BundlingOptions(
                 image=DockerImage.from_registry("python:3.12-slim"),
-                platform="linux/arm64", 
+                platform="linux/amd64", 
                 command=[
                     "bash",
                     "-c",
